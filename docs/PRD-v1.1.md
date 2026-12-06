@@ -1,4 +1,4 @@
-# BossMatch AI · PRD v1.1（第一版实现基线）
+# 职芽 Job Sprout · PRD v1.1（第一版实现基线）
 
 ## 1. 产品定位
 
