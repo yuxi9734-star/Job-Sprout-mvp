@@ -5,6 +5,7 @@ import { join, resolve } from "node:path";
 import { createWorker } from "tesseract.js";
 
 export const runtime = "nodejs";
+export const maxDuration = 120;
 
 function fileKind(name: string, bytes: Uint8Array): "pdf" | "image" | null {
   const lower = name.toLowerCase();

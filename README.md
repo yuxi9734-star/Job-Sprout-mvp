@@ -40,3 +40,9 @@ Google 官方将 Gemini 4 Live 的 Google Search Grounding 列为免费层支持
 - 当前没有账号、跨用户限流和全站预算熔断。公开部署前须在服务端增加限流与预算保护，并在模型项目中设置额度监控；不要把访问码重新放回普通用户流程。
 
 验证命令：`npm run typecheck`、`npm run build`。
+
+## 线上部署
+
+生产站点：[https://job-sprout-mvp.vercel.app](https://job-sprout-mvp.vercel.app)。Vercel 项目使用 Next.js 框架，生产环境配置 `AI_PROVIDER=deepseek`、`DEEPSEEK_MODEL=deepseek-flash` 和服务器端密钥 `DEEPSEEK_API_KEY`。本机 `.env.local` 和 `.vercel` 目录不会提交到 Git。
+
+目前由 Vercel CLI 手动部署：在项目目录运行 `vercel deploy --prod`。Vercel 账号尚未连接 GitHub 登录，因此推送 GitHub 后不会自动部署；要开启自动部署，先在 Vercel 账号添加 GitHub 连接，再将项目关联到 `yuxi9734-star/Job-Sprout-mvp`。
